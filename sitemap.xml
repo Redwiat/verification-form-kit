@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://redwiat.github.io/verification-form-kit/</loc></url>
+<url><loc>https://redwiat.github.io/verification-form-kit/playground.html</loc></url>
+<url><loc>https://redwiat.github.io/verification-form-kit/templates/email-classic.html</loc></url>
+<url><loc>https://redwiat.github.io/verification-form-kit/templates/email-minimal.html</loc></url>
+<url><loc>https://redwiat.github.io/verification-form-kit/templates/sms-mobile.html</loc></url>
+<url><loc>https://redwiat.github.io/verification-form-kit/templates/sms-split.html</loc></url>
+<url><loc>https://redwiat.github.io/verification-form-kit/templates/authenticator-dark.html</loc></url>
+<url><loc>https://redwiat.github.io/verification-form-kit/templates/authenticator-console.html</loc></url>
+<url><loc>https://redwiat.github.io/verification-form-kit/templates/eight-digit.html</loc></url>
+<url><loc>https://redwiat.github.io/verification-form-kit/templates/checkout-code.html</loc></url>
+<url><loc>https://redwiat.github.io/verification-form-kit/templates/new-device.html</loc></url>
+<url><loc>https://redwiat.github.io/verification-form-kit/templates/centered-cobalt.html</loc></url>
+<url><loc>https://redwiat.github.io/verification-form-kit/templates/compact-otp.html</loc></url>
+<url><loc>https://redwiat.github.io/verification-form-kit/templates/high-contrast.html</loc></url>
+<url><loc>https://redwiat.github.io/verification-form-kit/templates/recovery-code.html</loc></url>
+<url><loc>https://redwiat.github.io/verification-form-kit/templates/recovery-dark.html</loc></url>
+<url><loc>https://redwiat.github.io/verification-form-kit/templates/magic-link.html</loc></url>
+<url><loc>https://redwiat.github.io/verification-form-kit/templates/password-reset.html</loc></url>
+<url><loc>https://redwiat.github.io/verification-form-kit/templates/email-change.html</loc></url>
+<url><loc>https://redwiat.github.io/verification-form-kit/templates/passkey-prompt.html</loc></url>
+</urlset>

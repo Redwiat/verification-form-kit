@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://redwiat.github.io/verification-form-kit/sitemap.xml
